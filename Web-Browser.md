@@ -7,14 +7,10 @@ Web browser application follows a modular approach which made it easy to embed w
 
 Web Browser Engine
 ------------------
-
  - Also called as layout engine or rendering engine, 
  - Program that renders marked up content (HTML,XML) & and formatting information (CSS).
 
-
-
-Example:
-
+####Example:
  1.  Webkit - Rendering engine in Apple's Safari and Google's Chrome web browsers. Current versions of Chromium/Chrome (except iOS version) and Opera are based on Blink, a fork of WebKit.
  2. Gecko, the Mozilla project's open-source web browser engine, is used by Firefox web browser.
  3. Trident, the web browser engine from Internet Explorer. Trident has been superseded by EdgeHTML.
@@ -29,3 +25,9 @@ Example:
 | Presto   	| Opera Software                	| Opera               	| Opera                                 	| C++                  	|
 | Trident  	| Microsoft                     	| Internet Explorer   	| Internet Explorer                     	| C++                  	|
 | WebKit   	| Apple, KDE, Nokia             	| Apple Safari        	| Apple Safari                          	| C++                  	|
+
+####More Facts
+ - Blink was created by Google by forking WebKit
+ - EdgeHTML was created by Microsoft by forking Trident
+ - Opera switched to WebKit, then followed Google to Blink
+ - WebKit was created by Apple by forking KHTML
