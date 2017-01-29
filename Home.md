@@ -1,3 +1,1 @@
-Welcome to the HelloWorldFromWeb wiki!
-
-here it is : vishal
+After sailing through cross platform (C++, Qt) and open source culture in 2016 while my organization was switching it's technology stack, 2017 starts with further exploration into web technologies. With almost a decade or even more than that into desktop technologies, (particular around Microsoft .Net technologies), I am little nervous and more excited to foray into web plethora. The reasons behind enthusiasm are to follow the world over technology trend and to satiate my curiosity around the web since long back.
