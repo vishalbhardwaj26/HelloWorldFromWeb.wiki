@@ -10,7 +10,6 @@ Javascript Engine
 ####For example, 
 First JavaScript engine was created by Brendan Eich at Netscape Communications Corporation for the Netscape Navigator web browser. The engine, code named SpiderMonkey, is implemented in C++. More:
 
- - Carakan is used with Presto; 
  - Nitro with WebKit; 
  - SpiderMonkey with Gecko; 
  - KJS with KHTML; 
