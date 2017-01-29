@@ -29,5 +29,5 @@ First JavaScript engine was created by Brendan Eich at Netscape Communications C
 The goal of a JavaScript engine’s code parsing and execution process is to generate the most optimized code in the shortest possible time.
 
 
-References:
-https://www.html5rocks.com/en/tutorials/internals/howbrowserswork/
+More References:
+ - https://www.html5rocks.com/en/tutorials/internals/howbrowserswork/
