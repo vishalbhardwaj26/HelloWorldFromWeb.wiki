@@ -26,3 +26,6 @@ some options to do these basic steps
 	- github.com/angular/angular-cli
 	- commandline tool to setup inintial directory with end to end tests for angular 2 application
 
+
+> - npm Install (will install package.jspm dependecies and make node_modules
+> - npm start (will strat or serve your application)
