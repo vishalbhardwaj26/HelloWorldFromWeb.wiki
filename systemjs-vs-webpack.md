@@ -18,3 +18,5 @@ Note SystemJS is implementing the ES6 module loading standard. Webpack is just a
 Webpack, when configured, correctly does this for you (and bundles the output together). If you want to do something similar with SystemJS you would typically use a JavaScript task runner. The most popular task runner is another npm module called gulp.
 
 * SystemJS might lazy load a minified JavaScript file that has been minified by gulp. Gulp, when setup correctly, can minify files on the fly and live reload. Live reloading is the automatic detection of a code change and an automatic browser refresh to update. Great during development.
+
+http://react-etc.net/entry/angular-2-cli-moves-from-systemjs-to-webpack
