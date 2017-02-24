@@ -61,3 +61,4 @@
 * Backbone,Ember, Reactjs
 * Browser Engine
 * Runtime engine
+* package manager - bower, npm, ruby, gem, nuget
