@@ -51,6 +51,8 @@
 * nodemon - running server in watching mode
 * body-parser - for parsing form form body in key-value pair
 * wavi- for reverse engineering
+* express vs restify - for exposing rest apis
+* mangoose - accessing mongodb
 
 **Other MVC Framework**
 * Spring
